@@ -2,19 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kansai-country-rental.github.io/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://kansai-country-rental.github.io/aotani-apartment.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://kansai-country-rental.github.io/conditions-for-rent-apartment.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <loc>https://kansai-country-rental.github.io/aotani-apartment-long-term-lease.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kansai-country-rental.github.io/aotani-apartment-short-term-lease.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
