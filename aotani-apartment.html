@@ -92,7 +92,7 @@
   </header>
 
   <main id="top">
-    <!-- Clean Hero Intro & Rent Card (No duplicate photo, no extra CTA buttons) -->
+    <!-- Clean Hero Intro, Rent Summary & Quick Jump Buttons -->
     <section class="max-w-5xl mx-auto px-3.5 sm:px-6 pt-5 pb-6 sm:pt-10 sm:pb-8">
       <div class="space-y-4">
         <h1 class="text-2xl sm:text-4xl font-bold tracking-tight text-ink leading-tight">
@@ -100,46 +100,57 @@
         </h1>
 
         <p class="text-sm sm:text-lg font-semibold text-cedar leading-snug">
-          Working in Osaka/Nara but prefer a more spacious, affordable rural place to live?
+          Want to be close to the city (Osaka/Nara) but prefer a more spacious, affordable rural place to live?
         </p>
 
-        <p class="text-sm sm:text-base text-muted leading-relaxed max-w-3xl">
-          We have a spacious, comfortable apartment in the quiet foothills between Osaka and Nara, just a <strong class="text-ink">1-minute walk (approx. 100m)</strong> from
-          <strong class="text-ink">JR Kawachi-Katakami Station (JR Yamatoji Line)</strong> in <strong class="text-ink">Kashiwara City, Osaka Prefecture</strong> — direct from the owners with zero agency fees.
-        </p>
+        <div class="text-sm sm:text-base text-muted leading-relaxed max-w-3xl space-y-2">
+          <p>
+            Aotani Apartment is a spacious, comfortable apartment in the quiet foothills between Osaka and Nara.
+          </p>
+          <ul class="list-disc pl-5 space-y-1.5">
+            <li><strong class="text-ink">1-minute walk (approx. 100m)</strong> from JR Kawachi-Katakami Station so easy access to Osaka and Nara.</li>
+            <li>Rent direct from the owner so no key money/agency fees, etc.</li>
+          </ul>
+        </div>
 
         <!-- Clean Rent Summary Card -->
-        <div class="bg-white rounded-xl sm:rounded-2xl border border-stone-200/90 p-4 sm:p-5 shadow-sm space-y-3 max-w-3xl">
+        <div class="bg-white rounded-xl sm:rounded-2xl border border-stone-200/90 p-4 sm:p-5 shadow-sm space-y-2 max-w-3xl">
           <div class="flex items-baseline gap-2 flex-wrap">
-            <span class="text-2xl sm:text-3xl font-bold text-cedar">¥50,000</span>
-            <span class="text-sm text-muted font-medium">/ month + utilities</span>
+            <span class="text-xl sm:text-2xl font-bold text-cedar">¥50,000</span>
+            <span class="text-sm sm:text-base text-ink font-medium">long term rental (12 month lease)</span>
           </div>
-          <p class="text-xs sm:text-sm font-semibold text-ink">
-            Sharing OK — two people would be ¥25,000 / month per person.
-          </p>
-          <p class="text-xs sm:text-sm text-muted">
-            Move-in upfront: ¥50,000 first month + ¥50,000 refundable deposit (¥0 key money, ¥0 brokerage, ¥0 guarantor).
-          </p>
-          <div class="grid grid-cols-3 gap-2 pt-2 border-t border-stone-100 text-center">
-            <div class="bg-washi rounded-lg py-2 px-1">
-              <div class="text-xs font-bold text-cedar">¥0</div>
-              <div class="text-[11px] text-muted">Key Money</div>
-            </div>
-            <div class="bg-washi rounded-lg py-2 px-1">
-              <div class="text-xs font-bold text-cedar">¥0</div>
-              <div class="text-[11px] text-muted">Agency Fee</div>
-            </div>
-            <div class="bg-washi rounded-lg py-2 px-1">
-              <div class="text-xs font-bold text-cedar">None</div>
-              <div class="text-[11px] text-muted">Guarantor</div>
-            </div>
+          <div class="flex items-baseline gap-2 flex-wrap pt-1 border-t border-stone-100">
+            <span class="text-xl sm:text-2xl font-bold text-cedar">¥70,000</span>
+            <span class="text-sm sm:text-base text-ink font-medium">short term rental (min 1 month)</span>
           </div>
         </div>
+
+        <!-- Same-Page Quick Jump Buttons (2x3 on mobile, 3x2 on larger screens) -->
+        <nav aria-label="Page sections" class="grid grid-cols-2 sm:grid-cols-3 gap-2 max-w-3xl pt-1">
+          <a href="#photos" class="inline-flex items-center justify-center text-center px-3 py-2.5 rounded-lg bg-cedar hover:bg-cedarDark text-white font-semibold text-xs sm:text-sm transition-colors shadow-sm">
+            Photos &amp; Floor Plan
+          </a>
+          <a href="#video" class="inline-flex items-center justify-center text-center px-3 py-2.5 rounded-lg bg-cedar hover:bg-cedarDark text-white font-semibold text-xs sm:text-sm transition-colors shadow-sm">
+            Video Walk Through
+          </a>
+          <a href="#map" class="inline-flex items-center justify-center text-center px-3 py-2.5 rounded-lg bg-cedar hover:bg-cedarDark text-white font-semibold text-xs sm:text-sm transition-colors shadow-sm">
+            Location
+          </a>
+          <a href="#specs" class="inline-flex items-center justify-center text-center px-3 py-2.5 rounded-lg bg-cedar hover:bg-cedarDark text-white font-semibold text-xs sm:text-sm transition-colors shadow-sm">
+            Details for Renting
+          </a>
+          <a href="#local-area" class="inline-flex items-center justify-center text-center px-3 py-2.5 rounded-lg bg-cedar hover:bg-cedarDark text-white font-semibold text-xs sm:text-sm transition-colors shadow-sm">
+            Local Area Guide
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center text-center px-3 py-2.5 rounded-lg bg-cedar hover:bg-cedarDark text-white font-semibold text-xs sm:text-sm transition-colors shadow-sm">
+            Contact Andrew
+          </a>
+        </nav>
       </div>
     </section>
 
     <!-- Photo Gallery & Floor Plan (Directly under intro & rent) -->
-    <section id="photos" class="max-w-5xl mx-auto px-3.5 sm:px-6 pt-2 pb-8 sm:pt-4 sm:pb-12">
+    <section id="photos" class="scroll-mt-20 max-w-5xl mx-auto px-3.5 sm:px-6 pt-2 pb-8 sm:pt-4 sm:pb-12">
       <div class="flex flex-wrap items-end justify-between gap-3 mb-4 sm:mb-6">
         <div>
           <h2 class="text-xl sm:text-2xl font-bold text-ink">Photos &amp; Floor Plan</h2>
@@ -198,7 +209,7 @@
       </div>
 
       <!-- YouTube Video Walkthrough Link -->
-      <div class="mt-5 sm:mt-6 bg-white rounded-2xl border border-stone-200 p-4 sm:p-5 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div id="video" class="scroll-mt-20 mt-5 sm:mt-6 bg-white rounded-2xl border border-stone-200 p-4 sm:p-5 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div class="flex items-start sm:items-center gap-3.5">
           <div class="w-11 h-11 rounded-xl bg-red-600 text-white flex items-center justify-center shrink-0 shadow-sm" aria-hidden="true">
             <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
@@ -221,7 +232,7 @@
 
 
     <!-- Location Section -->
-    <section id="map" class="max-w-5xl mx-auto px-3.5 sm:px-6 pb-8 sm:pb-12">
+    <section id="map" class="scroll-mt-20 max-w-5xl mx-auto px-3.5 sm:px-6 pb-8 sm:pb-12">
       <div class="bg-white rounded-2xl sm:rounded-3xl border border-stone-200 p-4 sm:p-8 shadow-sm space-y-4 sm:space-y-5">
         <div class="flex flex-wrap items-end justify-between gap-4">
           <div class="max-w-2xl">
@@ -250,99 +261,139 @@
       </div>
     </section>
 
-    <!-- Single Unified Terms & Details Section (Includes all Space, Commute, Privacy & Flexible Terms info) -->
-    <section id="specs" class="bg-white border-y border-stone-200/80 py-8 sm:py-12">
-      <div class="max-w-5xl mx-auto px-3.5 sm:px-6">
-        <div class="mb-5 sm:mb-6">
+    <!-- Clean Structured Terms & Details Section -->
+    <section id="specs" class="scroll-mt-20 bg-white border-y border-stone-200/80 py-8 sm:py-12">
+      <div class="max-w-5xl mx-auto px-3.5 sm:px-6 space-y-5">
+        <div>
           <span class="text-xs font-semibold uppercase tracking-wider text-cedar">Property Summary</span>
           <h2 class="text-xl sm:text-2xl font-bold text-ink mt-1">Aotani Apartment — Terms &amp; Details</h2>
         </div>
 
-        <div class="grid md:grid-cols-2 gap-3 sm:gap-4 text-xs sm:text-sm">
-          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 space-y-3">
+        <div class="space-y-4 text-sm text-ink leading-relaxed max-w-3xl">
+          <!-- Rent & Costs -->
+          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 sm:p-5 space-y-4">
             <div>
-              <div class="text-xs font-semibold text-muted">Availability</div>
-              <div class="font-semibold text-cedar">Available Now (Immediate Move-In)</div>
+              <h3 class="text-base sm:text-lg font-bold text-cedar">Rent &amp; Costs</h3>
+              <p class="text-sm sm:text-base font-normal text-cedar mt-1.5">👉 2 options: <a href="#long-term" class="font-bold underline decoration-cedar/60 underline-offset-2 hover:text-cedarDark">Long-Term</a> or <a href="#short-term" class="font-bold underline decoration-cedar/60 underline-offset-2 hover:text-cedarDark">Short-Term</a></p>
             </div>
-            <div>
-              <div class="text-xs font-semibold text-muted">Location</div>
-              <div class="font-medium text-ink">Aotani, Kashiwara City, Osaka Prefecture (approx. 100m from JR Kawachi-Katakami Station)</div>
+
+            <div id="long-term" class="scroll-mt-20 space-y-2 pt-2 border-t border-stone-200/70">
+              <h4 class="text-sm sm:text-base font-bold text-ink">Long Term</h4>
+              <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-ink">
+                <li><strong>Fixed-term lease:</strong> 12 months minimum.</li>
+                <li><strong>Rent:</strong> ¥50,000 per month plus utilities. Utilities go into the tenant's name—we can help you set them up, and bills go directly to you to pay.</li>
+                <li><strong>One-time cleaning fee:</strong> ¥20,000 — a once-off fee paid upfront to cover cleaning out the apartment and resetting it after the tenant leaves.</li>
+                <li><strong>Security deposit:</strong> ¥100,000. You will forfeit the security deposit if you cancel the lease within 12 months. If you are unsure about committing to 12 months, we recommend renting for one month first to try the property and switching to a 12-month lease later.</li>
+                <li><strong>After 12 months:</strong> Your lease converts to a monthly rental under the same conditions, which you can cancel anytime with one month's notice.</li>
+                <li><strong>Important — Furnishings &amp; Appliances:</strong> We will ensure the apartment is fully furnished from day one when you move in. However, movable furniture and appliances (such as the refrigerator, washing machine, and air conditioners) are provided <em>as-is</em>—anything left behind by a previous tenant stays for the next tenant as long as it is working properly. If an item breaks down within one month of move-in, we will fix or replace it at our expense; after that, during a 12-month lease, repair or replacement is the tenant's responsibility (just as long-term tenants normally purchase their own appliances when moving into a new place). All fixed building systems—such as plumbing, electrical wiring, and the hot-water boiler—remain the landlord's responsibility at all times. For more information, please carefully review the Long-Term Lease document from the link below.</li>
+              </ul>
             </div>
-            <div>
-              <div class="text-xs font-semibold text-muted">Space &amp; Layout</div>
-              <div class="font-medium text-ink">85 m² (915 sq ft) 2-story apartment (1F: kitchen with IH stove, living room, modern unit bath, entrance hall; 2F: 2 separate medium bedrooms + 2 smaller adjoining rooms). Ideal for 2 people sharing or a home office.</div>
-            </div>
-            <div>
-              <div class="text-xs font-semibold text-muted">Station &amp; Commute</div>
-              <div class="font-medium text-ink">1-minute walk (approx. 100m) to <strong>JR Kawachi-Katakami Station (JR Yamatoji Line)</strong>.</div>
-              <div class="mt-2">
-                <div class="text-xs font-semibold text-ink">Train Times to Major Osaka Hubs</div>
-                <ul class="list-disc pl-4 mt-1 space-y-0.5 text-ink">
-                  <li><strong>Tennoji:</strong> approx. 32 mins (direct local, or transfer at Kyuhoji)</li>
-                  <li><strong>JR Namba:</strong> approx. 40 mins direct</li>
-                  <li><strong>Osaka / Umeda:</strong> approx. 55 mins (1 transfer)</li>
-                </ul>
-              </div>
-              <div class="mt-2">
-                <div class="text-xs font-semibold text-ink">Nearby Shopping &amp; Supermarkets</div>
-                <ul class="list-disc pl-4 mt-1 space-y-0.5 text-ink">
-                  <li><strong>Oji:</strong> approx. 7 mins direct (2 stops on JR Yamatoji Line)</li>
-                  <li><strong>Kawachi-Kokubu:</strong> approx. 15 mins (1 stop to Takaida + walk, or approx. 15 mins by bicycle)</li>
-                </ul>
-              </div>
-            </div>
-            <div>
-              <div class="text-xs font-semibold text-muted">Privacy &amp; Building</div>
-              <div class="font-medium text-ink">No other tenants in the building. Renovated half of a former university dorm; the other half is our rarely accessed storeroom.</div>
+
+            <div id="short-term" class="scroll-mt-20 space-y-2 pt-3 border-t border-stone-200/70">
+              <h4 class="text-sm sm:text-base font-bold text-ink">Short Term</h4>
+              <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-ink">
+                <li><strong>Fixed-term lease:</strong> 1 to 12 months (1-month minimum).</li>
+                <li><strong>Rent:</strong> ¥70,000 per month plus utilities. On a short-term lease, all utilities remain in the landlord's name and the tenant is invoiced for actual usage. Please refer to the Short-Term Lease from the link below for details.</li>
+                <li><strong>One-time cleaning fee:</strong> ¥20,000 — a once-off fee paid upfront to cover cleaning out the apartment and resetting it after the tenant leaves.</li>
+                <li><strong>Security deposit:</strong> ¥70,000—fully refundable minus any outstanding bills or costs incurred by the tenant. No key money or agency fees.</li>
+                <li><strong>Renewals:</strong> You can renew your lease indefinitely if there are no other reservations on the property. If you stay longer than 12 months, you can transfer to a monthly rental under the same rent and conditions as a Long-Term Lease (note that Long-Term Lease rent and conditions may have changed by that time).</li>
+                <li><strong>Furnishings &amp; Appliances:</strong> We will ensure the apartment is fully furnished and livable from day one. Please refer to the Short-Term Lease document from the link below for the current inventory list—if any listed item breaks down, we will repair or replace it within a reasonable time.</li>
+              </ul>
             </div>
           </div>
 
-          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 space-y-3">
-            <div>
-              <div class="text-xs font-semibold text-muted">Monthly Rent &amp; Contract</div>
-              <div class="font-semibold text-ink">¥50,000 / month + utilities (Sharing OK — ¥25,000 / month per person for 2 people; ¥0 management fee)</div>
-              <div class="font-medium text-ink mt-1">Month-to-month or 1-year contract (30-day notice).</div>
+          <!-- Shopping, Restaurants & Train Station -->
+          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 sm:p-5 space-y-3">
+            <h3 class="text-base sm:text-lg font-bold text-cedar">Shopping, Restaurants &amp; Train Station</h3>
+            <p class="text-xs sm:text-sm text-ink">
+              Aotani is a quiet rural area with no shops or restaurants immediately next to the apartment. The closest hub is <strong>Oji, Nara</strong> (search "Oji Nara", not Oji Tokyo)—a pleasant regional center with supermarkets, shops, and restaurants just 2 stops (approx. 7 mins) away on the JR Yamatoji Line, with regular trains from early morning to late evening (approx. 3–7 trains/hour). <strong>Kawachi-Kokubu</strong> is also easily reached in the opposite direction (approx. 15 mins via Takaida + walk, by bicycle, or via Kashiwara's free weekday Kirameki loop bus) for additional supermarkets and dining.
+            </p>
+            <p class="text-xs sm:text-sm text-ink">
+              The local train station is <strong>JR Kawachi-Katakami Station (JR Yamatoji Line)</strong>, approx. a 1-minute walk (100m).
+            </p>
+            <div class="pt-1">
+              <h4 class="text-xs sm:text-sm font-bold text-ink">Train Times to Major Osaka Hubs</h4>
+              <ul class="list-disc pl-5 mt-1 space-y-1 text-xs sm:text-sm text-ink">
+                <li><strong>Tennoji:</strong> approx. 32 mins (direct local, or transfer at Kyuhoji)</li>
+                <li><strong>JR Namba:</strong> approx. 40 mins direct</li>
+                <li><strong>Osaka / Umeda:</strong> approx. 55 mins (1 transfer)</li>
+              </ul>
             </div>
-            <div>
-              <div class="text-xs font-semibold text-muted">Upfront Move-In Costs</div>
-              <div class="font-medium text-ink">1-month refundable security deposit (¥50,000) ONLY — <strong>¥0 Key Money, ¥0 Brokerage Fee, ¥0 Guarantor Fee</strong>.</div>
-            </div>
-            <div>
-              <div class="text-xs font-semibold text-muted">Pets, Furnishing &amp; Internet</div>
-              <div class="font-medium text-ink"><strong>Pets OK with conditions.</strong> Semi-furnished appliances (fridge, washing machine, AC, IH stove) provided as-is. Fixed-line internet available upon request.</div>
-            </div>
-            <div>
-              <div class="text-xs font-semibold text-muted">Shopping &amp; Restaurants</div>
-              <div class="font-medium text-ink">Aotani is a quiet rural area with no shops or restaurants immediately next to the apartment. The closest hub is <strong>Oji, Nara</strong> (search "Oji Nara", not Oji Tokyo)—a pleasant regional center with supermarkets, shops, and restaurants just 2 stops (approx. 7 mins) away on the JR Yamatoji Line, with regular trains from early morning to late evening (approx. 3–7 trains/hour). <strong>Kawachi-Kokubu</strong> is also easily reached in the opposite direction (approx. 15 mins via Takaida + walk, by bicycle, or via Kashiwara's free weekday Kirameki loop bus) for additional supermarkets and dining.</div>
-            </div>
-            <div>
-              <div class="text-xs font-semibold text-muted">Living in Japan</div>
-              <div class="font-medium text-ink">If you are unfamiliar with Japan, we are happy to assist with house-related matters like paying bills and garbage disposal, and can provide general advice on living in Japan.</div>
-            </div>
-            <div>
-              <div class="text-xs font-semibold text-muted">Owner &amp; Parking</div>
-              <div class="font-medium text-ink">Direct owners (foreigners welcome). Paid monthly parking available directly across the street at Aotani Golf Garden.</div>
+          </div>
+
+          <!-- Building & Premises -->
+          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 sm:p-5 space-y-2">
+            <h3 class="text-base sm:text-lg font-bold text-cedar">Building &amp; Premises</h3>
+            <p class="text-xs sm:text-sm text-ink">
+              Aotani Apartment is in a large, old university dormitory building. We have renovated half of the building and turned it into an apartment. The other half is a storeroom where we keep miscellaneous items such as unused furniture and tools—so there is basically nobody else in the building apart from when we occasionally need to access something in storage.
+            </p>
+            <p class="text-xs sm:text-sm text-ink">
+              The building itself is old and not very appealing from the outside, but inside it has been renovated and is spacious and comfortable, including a modern unit bathroom and IH stove.
+            </p>
+          </div>
+
+          <!-- Pets -->
+          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 sm:p-5 space-y-1.5">
+            <h3 class="text-base sm:text-lg font-bold text-cedar">Pets</h3>
+            <p class="text-xs sm:text-sm text-ink">
+              We don't mind pets as long as you cover the cost of any significant damage done by your pet.
+            </p>
+          </div>
+
+          <!-- Internet -->
+          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 sm:p-5 space-y-2">
+            <h3 class="text-base sm:text-lg font-bold text-cedar">Internet</h3>
+            <p class="text-xs sm:text-sm text-ink">
+              Mobile reception at Aotani Apartment is inconsistent and varies by carrier, so cellular-based options like pocket Wi-Fi are not impossible, but often unreliable. A fixed-line connection (landline fiber) is necessary for reliable internet.
+            </p>
+            <p class="text-xs sm:text-sm text-ink">
+              We are currently setting up a fixed-line fiber connection for short-term tenants—this should be ready by around mid-January.
+            </p>
+          </div>
+
+          <!-- Parking -->
+          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 sm:p-5 space-y-1.5">
+            <h3 class="text-base sm:text-lg font-bold text-cedar">Parking</h3>
+            <p class="text-xs sm:text-sm text-ink">
+              There is nowhere to park on the property, but paid monthly parking is available directly across the street. If you have a vehicle that you need to park, please let us know and we'll give you the details.
+            </p>
+          </div>
+
+          <!-- Living in Japan -->
+          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 sm:p-5 space-y-2">
+            <h3 class="text-base sm:text-lg font-bold text-cedar">Living in Japan</h3>
+            <p class="text-xs sm:text-sm text-ink">
+              Whether long term or short term, you will need to sort and put out garbage according to local council procedures.
+            </p>
+            <p class="text-xs sm:text-sm text-ink">
+              If you are unfamiliar with Japan, we are happy to assist with house-related matters like garbage disposal and can provide general advice on living in Japan. Please let us know if you need advice in English!
+            </p>
+          </div>
+
+          <!-- Rental Contract -->
+          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 sm:p-5 space-y-3">
+            <h3 class="text-base sm:text-lg font-bold text-cedar">Rental Contract</h3>
+            <p class="text-xs sm:text-sm text-ink">
+              Aotani Apartment is a privately owned rental property in a rural part of Japan, so the renting procedure may differ from renting through a real estate agency in the city. Please click the relevant link below to read the document summarizing the terms and conditions of the lease, which we will ask you to sign if you decide to rent. Choose whether you are interested in a long-term or short-term stay and review that document carefully.
+            </p>
+            <p class="text-xs sm:text-sm text-ink">
+              Please note that we are currently transitioning this property from long-term rentals to also offer short-term leases. Because this is still a work in progress, some details in the contracts below may change before signing, and certain terms can be discussed if needed. Please use the documents below as a guide to the contract you would be asked to sign.
+            </p>
+            <div class="flex flex-col sm:flex-row flex-wrap gap-2.5 sm:gap-3 pt-1">
+              <a href="aotani-apartment-long-term-lease.html" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-cedar hover:bg-cedarDark text-white font-semibold text-xs sm:text-sm transition-colors">
+                Long-Term Lease →
+              </a>
+              <a href="aotani-apartment-short-term-lease.html" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-cedar hover:bg-cedarDark text-white font-semibold text-xs sm:text-sm transition-colors">
+                Short-Term Lease →
+              </a>
             </div>
           </div>
         </div>
-      </div>
-    </section>
-
-
-    <!-- Conditions for Rent Callout -->
-    <section class="max-w-5xl mx-auto px-3.5 sm:px-6 pt-8 sm:pt-10">
-      <div class="bg-white rounded-2xl border border-stone-200 p-4 sm:p-6 shadow-sm space-y-2.5">
-        <div>
-          <a href="conditions-for-rent-apartment.html" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-cedar hover:bg-cedarDark text-white font-semibold text-xs sm:text-sm transition-colors">Conditions for Rent →</a>
-        </div>
-        <p class="text-xs sm:text-sm text-muted leading-relaxed">
-          There are conditions for renting this apartment. If you are interested, please have a look at the Conditions for Rent.
-        </p>
       </div>
     </section>
 
     <!-- Discover Kashiwara Callout -->
-    <section class="max-w-5xl mx-auto px-3.5 sm:px-6 pt-6 sm:pt-12 pb-2 sm:pb-4">
+    <section id="local-area" class="scroll-mt-20 max-w-5xl mx-auto px-3.5 sm:px-6 pt-6 sm:pt-12 pb-2 sm:pb-4">
       <div class="bg-cedar text-white rounded-2xl sm:rounded-3xl p-4 sm:p-8 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4 sm:gap-6">
         <div class="space-y-1.5 max-w-2xl">
           <h2 class="text-2xl sm:text-3xl font-bold leading-snug">Local Area Guide</h2>
@@ -358,7 +409,7 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="max-w-5xl mx-auto px-3.5 sm:px-6 pt-6 pb-10 sm:pt-8 sm:pb-16">
+    <section id="contact" class="scroll-mt-20 max-w-5xl mx-auto px-3.5 sm:px-6 pt-6 pb-10 sm:pt-8 sm:pb-16">
       <div class="bg-white rounded-2xl sm:rounded-3xl border border-stone-200 p-4 sm:p-10 shadow-sm grid md:grid-cols-12 gap-5 sm:gap-8 items-center">
         <div class="md:col-span-7 space-y-3">
           <span class="text-xs font-semibold uppercase tracking-wider text-cedar">Direct Owner Contact</span>
@@ -500,5 +551,18 @@
       });
     })();
   </script>
+<script>
+    // Smooth scroll for same-page jump buttons (works on live site & inside preview iframes)
+    document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        var id = link.getAttribute('href').slice(1);
+        var target = id ? document.getElementById(id) : null;
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+</script>
 </body>
 </html>
