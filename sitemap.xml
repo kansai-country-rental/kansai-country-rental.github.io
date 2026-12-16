@@ -74,6 +74,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://kansai-country-rental.github.io/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kansai-country-rental.github.io/faq.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kansai-country-rental.github.io/faq-ja.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kansai-country-rental.github.io/faq.html" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kansai-country-rental.github.io/faq-ja.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kansai-country-rental.github.io/faq.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kansai-country-rental.github.io/faq-ja.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kansai-country-rental.github.io/faq.html" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://kansai-country-rental.github.io/discover-kashiwara.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://kansai-country-rental.github.io/discover-kashiwara.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://kansai-country-rental.github.io/discover-kashiwara-ja.html" />
