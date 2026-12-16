@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/jpeg" href="data:image/jpeg;base64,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" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', '"Noto Sans JP"', '"Hiragino Kaku Gothic ProN"', '"Yu Gothic"', 'system-ui', 'sans-serif'] },
+          colors: { washi: '#FAF8F4', sand: '#F1ECE3', cedar: '#1F4E3D', cedarDark: '#16382C', moss: '#3A6B56', clay: '#C26D4A', ink: '#1E2421', muted: '#5A6560' }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background-color: #FAF8F4; color: #1E2421; }
+    .photo-card img { transition: transform 0.35s ease; }
+    .photo-card:hover img { transform: scale(1.03); }
+    .toast-enter { animation: fadeSlideUp 0.25s ease forwards; }
+    @keyframes fadeSlideUp { from { opacity: 0; transform: translate(-50%, 10px); } to { opacity: 1; transform: translate(-50%, 0); } }
+  </style>
+  <title>青谷アパート（柏原市青谷）｜短期 月額70,000円・長期 月額55,000円｜85㎡・JR河内堅上駅徒歩1分・礼金仲介手数料0円</title>
+  <meta name="description" content="大阪府柏原市青谷の広々とした85㎡・2階建て賃貸「青谷アパート」。JR大和路線「河内堅上駅」徒歩1分（約100m）。家具家電付き短期プラン月額70,000円（1ヶ月〜）・長期プラン月額55,000円（12ヶ月〜）。固定光回線インターネット無料、礼金0円・仲介手数料0円・保証人不要、ペット相談可。" />
+  <link rel="canonical" href="https://kansai-country-rental.github.io/aotani-apartment-ja.html" />
+  <link rel="alternate" hreflang="en" href="https://kansai-country-rental.github.io/aotani-apartment.html" />
+  <link rel="alternate" hreflang="ja" href="https://kansai-country-rental.github.io/aotani-apartment-ja.html" />
+  <link rel="alternate" hreflang="x-default" href="https://kansai-country-rental.github.io/aotani-apartment.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Kansai Country Rental" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:title" content="青谷アパート（柏原市青谷）｜短期 月額70,000円・長期 月額55,000円｜85㎡・JR河内堅上駅徒歩1分・礼金仲介手数料0円" />
+  <meta property="og:description" content="大阪府柏原市青谷の広々とした85㎡・2階建て賃貸「青谷アパート」。JR大和路線「河内堅上駅」徒歩1分（約100m）。家具家電付き短期プラン月額70,000円（1ヶ月〜）・長期プラン月額55,000円（12ヶ月〜）。固定光回線インターネット無料、礼金0円・仲介手数料0円・保証人不要、ペット相談可。" />
+  <meta property="og:url" content="https://kansai-country-rental.github.io/aotani-apartment-ja.html" />
+  <meta property="og:image" content="https://kansai-country-rental.github.io/images/01_stairs_top.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="青谷アパート（柏原市青谷）｜短期 月額70,000円・長期 月額55,000円｜85㎡・JR河内堅上駅徒歩1分・礼金仲介手数料0円" />
+  <meta name="twitter:description" content="大阪府柏原市青谷の広々とした85㎡・2階建て賃貸「青谷アパート」。JR大和路線「河内堅上駅」徒歩1分（約100m）。家具家電付き短期プラン月額70,000円（1ヶ月〜）・長期プラン月額55,000円（12ヶ月〜）。固定光回線インターネット無料、礼金0円・仲介手数料0円・保証人不要、ペット相談可。" />
+  <meta name="twitter:image" content="https://kansai-country-rental.github.io/images/01_stairs_top.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Apartment",
+        "@id": "https://kansai-country-rental.github.io/aotani-apartment-ja.html#apartment",
+        "name": "青谷アパート（大阪府柏原市青谷）— Kansai Country Rental",
+        "url": "https://kansai-country-rental.github.io/aotani-apartment-ja.html",
+        "inLanguage": "ja",
+        "description": "大阪府柏原市青谷の広々とした85㎡・2階建てリノベーション済み賃貸アパート。JR大和路線「河内堅上駅」から徒歩1分（約100m）。大家直接募集のため礼金0円・仲介手数料0円・保証人不要、固定光回線インターネット（データ無制限）家賃込み。短期家具家電付きプラン（月額70,000円・最短1ヶ月〜12ヶ月）および長期プラン（月額55,000円・12ヶ月以上）から選択可能。ペット相談可。",
+        "image": [
+          "https://kansai-country-rental.github.io/images/01_stairs_top.jpg",
+          "https://kansai-country-rental.github.io/images/02_kitchen.jpg",
+          "https://kansai-country-rental.github.io/images/03_living.jpg",
+          "https://kansai-country-rental.github.io/images/04_shower.jpg",
+          "https://kansai-country-rental.github.io/images/06_room1.jpg",
+          "https://kansai-country-rental.github.io/images/07_room2.jpg",
+          "https://kansai-country-rental.github.io/images/08_tatami.jpg",
+          "https://kansai-country-rental.github.io/images/11_floorplan.jpg"
+        ],
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 85,
+          "unitCode": "MTK"
+        },
+        "numberOfRooms": 4,
+        "numberOfBedrooms": 2,
+        "petsAllowed": true,
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "柏原市青谷",
+          "addressRegion": "大阪府",
+          "postalCode": "582-0014",
+          "addressCountry": "JP"
+        },
+        "amenityFeature": [
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "JR大和路線「河内堅上駅」徒歩1分（約100m）",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "固定光回線インターネット（無制限）家賃込み",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "大家直接契約 — 礼金0円・仲介手数料0円・保証人不要",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "家具家電・IHコンロ・ユニットバス・洗濯機・冷蔵庫・エアコン完備",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "ペット相談可（条件あり）",
+            "value": true
+          }
+        ],
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "短期プラン（家具家電付き定期借家・1〜12ヶ月、最短1ヶ月）",
+            "url": "https://kansai-country-rental.github.io/aotani-apartment-short-term-lease-ja.html",
+            "price": "70000",
+            "priceCurrency": "JPY",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": 70000,
+              "priceCurrency": "JPY",
+              "unitCode": "MON"
+            },
+            "availability": "https://schema.org/InStock",
+            "description": "月額70,000円＋光熱費実費精算（固定光回線インターネット・汲み取り費用は家賃込み）。初回清掃費20,000円、敷金70,000円（退去時実費精算後に返金）、礼金0円・仲介手数料0円・保証人不要。"
+          },
+          {
+            "@type": "Offer",
+            "name": "長期プラン（定期借家・最低12ヶ月、13ヶ月目以降は月極更新可）",
+            "url": "https://kansai-country-rental.github.io/aotani-apartment-long-term-lease-ja.html",
+            "price": "55000",
+            "priceCurrency": "JPY",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": 55000,
+              "priceCurrency": "JPY",
+              "unitCode": "MON"
+            },
+            "availability": "https://schema.org/InStock",
+            "description": "月額55,000円＋光熱費（入居者名義・固定光回線インターネットは家賃込み）。初回清掃費20,000円、敷金100,000円（12ヶ月満了後は退去時精算のうえ返金）、礼金0円・仲介手数料0円・保証人不要。"
+          }
+        ]
+      },
+      {
+        "@type": "VideoObject",
+        "name": "青谷アパート 紹介動画（大阪府柏原市青谷）",
+        "description": "JR大和路線・河内堅上駅徒歩1分の85㎡・2階建て賃貸「青谷アパート」の室内と周辺環境のYouTube動画ツアー。",
+        "thumbnailUrl": "https://kansai-country-rental.github.io/images/01_stairs_top.jpg",
+        "uploadDate": "2026-11-24",
+        "contentUrl": "https://youtube.com/shorts/xR_T3HhrcN0",
+        "embedUrl": "https://www.youtube.com/embed/xR_T3HhrcN0"
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="font-sans antialiased selection:bg-cedar selection:text-white">
+  <header class="sticky top-0 z-40 bg-washi/95 backdrop-blur border-b border-stone-200/80">
+    <div class="max-w-5xl mx-auto px-3.5 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2.5 sm:gap-6">
+      <a href="index-ja.html" class="flex items-center gap-2.5 min-w-0">
+        <img src="data:image/jpeg;base64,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" alt="Kansai Country Rental" class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg object-cover shrink-0 shadow-sm border border-stone-200" />
+        <div class="min-w-0">
+          <div class="font-semibold text-sm sm:text-base text-ink leading-tight truncate">Kansai Country Rental</div>
+          <div class="text-[11px] text-muted leading-tight truncate">大家直接賃貸 · 大阪・奈良</div>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+        <nav class="hidden md:flex items-center gap-2.5">
+          <a href="aotani-apartment-ja.html" class="px-3.5 py-2 rounded-lg text-white text-sm font-medium transition-colors whitespace-nowrap bg-cedarDark ring-2 ring-cedar/30">青谷アパート</a>
+          <a href="discover-kashiwara-ja.html" class="px-3.5 py-2 rounded-lg text-white text-sm font-medium transition-colors whitespace-nowrap bg-cedar hover:bg-cedarDark">柏原エリア案内</a>
+          <a href="inquire-ja.html" class="px-3.5 py-2 rounded-lg text-white text-sm font-medium transition-colors whitespace-nowrap bg-cedar hover:bg-cedarDark">お問い合わせ</a>
+        </nav>
+        <a href="aotani-apartment.html" lang="en" hreflang="en" class="px-3.5 py-2 rounded-lg bg-white hover:bg-emerald-50 text-cedar text-sm font-bold ring-1 ring-inset ring-cedar shadow-sm transition-colors whitespace-nowrap">English</a>
+        <button id="mobileMenuBtn" type="button" aria-label="メニューを開く" class="md:hidden p-2 rounded-lg border border-stone-300 text-ink hover:bg-sand">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden border-t border-stone-200 bg-washi px-3.5 py-3 flex flex-col gap-2 text-sm font-medium shadow-sm">
+      <a href="aotani-apartment-ja.html" class="px-3.5 py-2.5 rounded-lg bg-cedar hover:bg-cedarDark text-white text-center">青谷アパート</a>
+      <a href="discover-kashiwara-ja.html" class="px-3.5 py-2.5 rounded-lg bg-cedar hover:bg-cedarDark text-white text-center">柏原エリア案内</a>
+      <a href="inquire-ja.html" class="px-3.5 py-2.5 rounded-lg bg-cedar hover:bg-cedarDark text-white text-center">お問い合わせ</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ヒーロー紹介・家賃概要・ページ内ジャンプボタン -->
+    <section class="max-w-5xl mx-auto px-3.5 sm:px-6 pt-5 pb-6 sm:pt-10 sm:pb-8">
+      <div class="space-y-4">
+        <h1 class="text-2xl sm:text-4xl font-bold tracking-tight text-ink leading-tight">
+          青谷アパート（柏原市青谷）
+        </h1>
+
+        <p class="text-sm sm:text-lg font-semibold text-cedar leading-snug">
+          大阪・奈良の都市部へ手軽に通える距離で、広々とした手頃な自然環境の住まいをお探しですか？
+        </p>
+
+        <div class="text-sm sm:text-base text-muted leading-relaxed max-w-3xl space-y-2">
+          <p>
+            青谷アパートは、大阪と奈良の県境の静かな山麓エリアにある、広々として快適な85㎡・2階建てアパートです。
+          </p>
+          <ul class="list-disc pl-5 space-y-1.5">
+            <li>JR大和路線「河内堅上駅」から徒歩約1分（約100m）で、大阪・奈良方面へスムーズにアクセス可能。</li>
+            <li>大家直接募集のため、礼金・仲介手数料・保証人等は不要です。</li>
+          </ul>
+        </div>
+
+        <!-- 家賃概要カード -->
+        <div class="bg-white rounded-xl sm:rounded-2xl border border-stone-200/90 p-4 sm:p-5 shadow-sm space-y-2 max-w-3xl">
+          <div class="flex items-baseline gap-1.5 flex-wrap">
+            <span class="text-xl sm:text-2xl font-bold text-cedar whitespace-nowrap">¥70,000</span>
+            <span class="text-sm sm:text-base text-ink font-normal whitespace-nowrap">/ 月 - <strong class="font-bold">短期プラン</strong>（最短1ヶ月〜・家具家電付き）</span>
+          </div>
+          <div class="flex items-baseline gap-1.5 flex-wrap pt-1 border-t border-stone-100">
+            <span class="text-xl sm:text-2xl font-bold text-cedar whitespace-nowrap">¥55,000</span>
+            <span class="text-sm sm:text-base text-ink font-normal whitespace-nowrap">/ 月 - <strong class="font-bold">長期プラン</strong>（12ヶ月以上）</span>
+          </div>
+          <p class="text-xs sm:text-sm font-semibold text-cedar pt-1.5 border-t border-stone-100">
+            固定光回線インターネット（データ無制限）家賃込み。
+          </p>
+        </div>
+
+        <!-- ページ内ジャンプボタン -->
+        <nav aria-label="ページ内メニュー" class="grid grid-cols-2 sm:grid-cols-3 gap-2 max-w-3xl pt-1">
+          <a href="#photos" class="inline-flex items-center justify-center text-center px-3 py-2.5 rounded-lg bg-cedar hover:bg-cedarDark text-white font-semibold text-xs sm:text-sm transition-colors shadow-sm">
+            写真・間取り図
+          </a>
+          <a href="#video" class="inline-flex items-center justify-center text-center px-3 py-2.5 rounded-lg bg-cedar hover:bg-cedarDark text-white font-semibold text-xs sm:text-sm transition-colors shadow-sm">
+            紹介動画
+          </a>
+          <a href="#map" class="inline-flex items-center justify-center text-center px-3 py-2.5 rounded-lg bg-cedar hover:bg-cedarDark text-white font-semibold text-xs sm:text-sm transition-colors shadow-sm">
+            所在地・地図
+          </a>
+          <a href="#specs" class="inline-flex items-center justify-center text-center px-3 py-2.5 rounded-lg bg-cedar hover:bg-cedarDark text-white font-semibold text-xs sm:text-sm transition-colors shadow-sm">
+            賃貸条件・詳細
+          </a>
+          <a href="#local-area" class="inline-flex items-center justify-center text-center px-3 py-2.5 rounded-lg bg-cedar hover:bg-cedarDark text-white font-semibold text-xs sm:text-sm transition-colors shadow-sm">
+            周辺エリア案内
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center text-center px-3 py-2.5 rounded-lg bg-cedar hover:bg-cedarDark text-white font-semibold text-xs sm:text-sm transition-colors shadow-sm">
+            お問い合わせ
+          </a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 写真ギャラリー＆間取り図 -->
+    <section id="photos" class="scroll-mt-20 max-w-5xl mx-auto px-3.5 sm:px-6 pt-2 pb-8 sm:pt-4 sm:pb-12">
+      <div class="flex flex-wrap items-end justify-between gap-3 mb-4 sm:mb-6">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-bold text-ink">写真・間取り図</h2>
+          <p class="text-xs sm:text-sm text-muted mt-1">写真をクリックすると拡大表示されます。</p>
+        </div>
+        <button id="openFloorplanBtn" type="button" class="px-3.5 py-2 rounded-lg bg-sand hover:bg-stone-200 text-ink text-xs sm:text-sm font-semibold border border-stone-300 transition-colors">
+          間取り図を開く（1階・2階）
+        </button>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2 sm:gap-4">
+        <button type="button" data-photo-index="0" class="photo-card group relative overflow-hidden rounded-xl border border-stone-200 bg-stone-100 aspect-[4/3] text-left">
+          <img src="images/01_stairs_top.jpg" alt="青谷アパート — 明るい2階ホールと階段" class="w-full h-full object-cover" />
+          <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-black/65 text-white text-[11px] font-medium">2階ホール・階段</span>
+        </button>
+        <button type="button" data-photo-index="1" class="photo-card group relative overflow-hidden rounded-xl border border-stone-200 bg-stone-100 aspect-[4/3] text-left">
+          <img src="images/02_kitchen.jpg" alt="1階キッチン — IHコンロ付きの使いやすいキッチン" class="w-full h-full object-cover" />
+          <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-black/65 text-white text-[11px] font-medium">1階キッチン</span>
+        </button>
+        <button type="button" data-photo-index="2" class="photo-card group relative overflow-hidden rounded-xl border border-stone-200 bg-stone-100 aspect-[4/3] text-left">
+          <img src="images/03_living.jpg" alt="1階リビング — 広々としたリビングスペース" class="w-full h-full object-cover" />
+          <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-black/65 text-white text-[11px] font-medium">1階リビング</span>
+        </button>
+        <button type="button" data-photo-index="3" class="photo-card group relative overflow-hidden rounded-xl border border-stone-200 bg-stone-100 aspect-[4/3] text-left">
+          <img src="images/04_shower.jpg" alt="1階バスルーム — 清潔なユニットバス・シャワー" class="w-full h-full object-cover" />
+          <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-black/65 text-white text-[11px] font-medium">ユニットバス</span>
+        </button>
+        <button type="button" data-photo-index="4" class="photo-card group relative overflow-hidden rounded-xl border border-stone-200 bg-stone-100 aspect-[4/3] text-left">
+          <img src="images/05_toilet.jpg" alt="1階トイレ — 洋式トイレ設備" class="w-full h-full object-cover" />
+          <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-black/65 text-white text-[11px] font-medium">1階トイレ</span>
+        </button>
+        <button type="button" data-photo-index="5" class="photo-card group relative overflow-hidden rounded-xl border border-stone-200 bg-stone-100 aspect-[4/3] text-left">
+          <img src="images/06_room1.jpg" alt="2階 洋室1 — 明るい独立個室（ルームシェアや書斎にも最適）" class="w-full h-full object-cover" />
+          <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-black/65 text-white text-[11px] font-medium">2階 洋室1</span>
+        </button>
+        <button type="button" data-photo-index="6" class="photo-card group relative overflow-hidden rounded-xl border border-stone-200 bg-stone-100 aspect-[4/3] text-left">
+          <img src="images/07_room2.jpg" alt="2階 洋室2 — 2つ目の独立ベッドルーム" class="w-full h-full object-cover" />
+          <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-black/65 text-white text-[11px] font-medium">2階 洋室2</span>
+        </button>
+        <button type="button" data-photo-index="7" class="photo-card group relative overflow-hidden rounded-xl border border-stone-200 bg-stone-100 aspect-[4/3] text-left">
+          <img src="images/08_tatami.jpg" alt="2階 和室 — 明るい畳の多目的スペース" class="w-full h-full object-cover" />
+          <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-black/65 text-white text-[11px] font-medium">2階 和室（畳）</span>
+        </button>
+        <button type="button" data-photo-index="8" class="photo-card group relative overflow-hidden rounded-xl border border-stone-200 bg-stone-100 aspect-[4/3] text-left">
+          <img src="images/09_front.jpg" alt="青谷アパート — 柏原市青谷の静かな外観" class="w-full h-full object-cover" />
+          <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-black/65 text-white text-[11px] font-medium">建物外観</span>
+        </button>
+        <button type="button" data-photo-index="9" class="photo-card group relative overflow-hidden rounded-xl border border-stone-200 bg-stone-100 aspect-[4/3] text-left">
+          <img src="images/10_view.jpg" alt="柏原市青谷を囲む緑豊かな山々の風景" class="w-full h-full object-cover" />
+          <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-black/65 text-white text-[11px] font-medium">周辺の自然風景</span>
+        </button>
+        <button type="button" data-photo-index="10" class="photo-card group relative overflow-hidden rounded-xl border border-stone-200 bg-white aspect-[4/3] text-left">
+          <img src="images/11_floorplan.jpg" alt="間取り図 — 1階・2階 合計85㎡" class="w-full h-full object-contain p-1" />
+          <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-cedar text-white text-[11px] font-medium">間取り図（85㎡）</span>
+        </button>
+      </div>
+
+      <!-- YouTube動画リンク -->
+      <div id="video" class="scroll-mt-20 mt-5 sm:mt-6 bg-white rounded-2xl border border-stone-200 p-4 sm:p-5 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex items-start sm:items-center gap-3.5">
+          <div class="w-11 h-11 rounded-xl bg-red-600 text-white flex items-center justify-center shrink-0 shadow-sm" aria-hidden="true">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-sm sm:text-base font-bold text-ink">紹介動画 — 青谷アパート</h3>
+            <p class="text-xs sm:text-sm text-muted mt-0.5 leading-relaxed">
+              アパート室内と周辺の自然環境をYouTubeショート動画でご覧いただけます。
+            </p>
+          </div>
+        </div>
+        <a href="https://youtube.com/shorts/xR_T3HhrcN0" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-cedar hover:bg-cedarDark text-white text-xs sm:text-sm font-semibold transition-colors shrink-0">
+          YouTubeで動画を見る ↗
+        </a>
+      </div>
+    </section>
+
+    <!-- 所在地・地図セクション -->
+    <section id="map" class="scroll-mt-20 max-w-5xl mx-auto px-3.5 sm:px-6 pb-8 sm:pb-12">
+      <div class="bg-white rounded-2xl sm:rounded-3xl border border-stone-200 p-4 sm:p-8 shadow-sm space-y-4 sm:space-y-5">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div class="max-w-2xl">
+            <h2 class="text-2xl sm:text-3xl font-bold text-ink">所在地・アクセス</h2>
+            <p class="text-xs sm:text-sm text-muted mt-1.5 leading-relaxed">
+              プライバシー保護のため、地図およびリンクはアパートから<strong>約100m（徒歩約1分）</strong>の<strong>JR大和路線「河内堅上駅」</strong>を表示しています。
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <a href="https://www.google.com/maps/search/?api=1&query=Kawachi-Katakami+Station+Kashiwara+Osaka&query_place_id=ChIJu9mGZaQoAWARCcd1VDlOkGY" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-cedar hover:bg-cedarDark text-white text-xs sm:text-sm font-semibold transition-colors">
+              JR河内堅上駅をGoogleマップで開く ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="w-full overflow-hidden rounded-2xl border border-stone-200 bg-sand/40">
+          <iframe
+            title="大阪府柏原市・JR河内堅上駅のGoogleマップ"
+            src="https://maps.google.com/maps?q=Kawachi-Katakami+Station,+Kashiwara,+Osaka,+Japan&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            class="w-full h-60 sm:h-96 border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- 賃貸条件・物件詳細セクション -->
+    <section id="specs" class="scroll-mt-20 bg-white border-y border-stone-200/80 py-8 sm:py-12">
+      <div class="max-w-5xl mx-auto px-3.5 sm:px-6 space-y-5">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-cedar">物件概要</span>
+          <h2 class="text-xl sm:text-2xl font-bold text-ink mt-1">青谷アパート — 賃貸条件・詳細</h2>
+        </div>
+
+        <div class="space-y-4 text-sm text-ink leading-relaxed max-w-3xl">
+          <!-- 家賃・初期費用 -->
+          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 sm:p-5 space-y-4">
+            <div>
+              <h3 class="text-base sm:text-lg font-bold text-cedar">家賃・初期費用</h3>
+              <p class="text-sm sm:text-base font-normal text-cedar mt-1.5">👉 ご希望に合わせて2つのプランから選べます：<a href="#long-term" class="font-bold underline decoration-cedar/60 underline-offset-2 hover:text-cedarDark">長期プラン</a> または <a href="#short-term" class="font-bold underline decoration-cedar/60 underline-offset-2 hover:text-cedarDark">短期プラン</a></p>
+            </div>
+
+            <div id="long-term" class="scroll-mt-20 space-y-2 pt-2 border-t border-stone-200/70">
+              <h4 class="text-sm sm:text-base font-bold text-ink">長期プラン（12ヶ月以上）</h4>
+              <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-ink">
+                <li><strong>契約期間：</strong> 最低12ヶ月間の定期借家契約。</li>
+                <li><strong>月額家賃：</strong> 55,000円＋光熱費。光熱費（電気・ガス・水道・汲み取り）はご入居者様名義でのご契約となります（手続きはサポートいたします。請求書は直接ご入居者様へ届きます）。</li>
+                <li><strong>初回清掃費：</strong> 20,000円（退去後の室内清掃・リセット費用として契約時に一度のみお支払いいただく返金不可の費用です）。</li>
+                <li><strong>敷金（保証金）：</strong> 100,000円。礼金・仲介手数料・保証人は不要です。12ヶ月未満で途中解約された場合、敷金は返金されません（12ヶ月住まれるか迷われる場合は、まず短期プランで1ヶ月お試しいただき、後から12ヶ月の長期プランへ切り替えることをおすすめします）。</li>
+                <li><strong>13ヶ月目以降：</strong> 同じ条件のまま月極契約へ移行し、1ヶ月前のご連絡でいつでも解約可能です。</li>
+                <li><strong>家具・家電について（重要）：</strong> ご入居初日からすぐ暮らせるよう家具・家電一式を備えた状態でお引き渡ししますが、可動式の家具・家電（冷蔵庫・洗濯機・エアコン等）は<em>現状渡し（サービス品）</em>となります。入居後1ヶ月以内に故障した場合は大家負担で修理・交換いたしますが、それ以降の修理・買い替えはご入居者様のご負担となります（不要・故障品の撤去は大家負担で承ります）。配管・電気配線・IHコンロ・屋外給湯器などの建物設備は常時大家が責任を持って維持管理します。詳細は下記の長期賃貸借契約書をご確認ください。</li>
+              </ul>
+            </div>
+
+            <div id="short-term" class="scroll-mt-20 space-y-2 pt-3 border-t border-stone-200/70">
+              <h4 class="text-sm sm:text-base font-bold text-ink">短期プラン（1〜12ヶ月・家具家電付き）</h4>
+              <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-ink">
+                <li><strong>契約期間：</strong> 1ヶ月〜12ヶ月（最短1ヶ月以上）の定期借家契約。</li>
+                <li><strong>月額家賃：</strong> 70,000円＋光熱費実費。短期プランでは光熱費の契約は大家名義のまま維持し、メーター検針に基づく実際の使用量をご精算いただきます（固定光回線インターネットおよび汲み取り費用は家賃に含まれます）。詳細は下記の短期賃貸借契約書をご確認ください。</li>
+                <li><strong>初回清掃費：</strong> 20,000円（退去後の専門清掃・リネンリセット費用として入居時に一度のみお支払いいただく返金不可の費用です）。</li>
+                <li><strong>敷金（保証金）：</strong> 70,000円（未精算の光熱費や損傷等の実費を差し引き、退去後2週間以内に全額返金いたします）。礼金・仲介手数料・保証人は不要です。</li>
+                <li><strong>契約延長・更新：</strong> 次の予約が入っていない限り、柔軟に延長可能です。12ヶ月を超えて滞在される場合は、その時点の長期プラン条件での月極契約へ移行することも可能です（長期プランの家賃・条件はその時点で変更されている場合があります）。</li>
+                <li><strong>家具・家電について：</strong> ご入居初日から快適に生活できるよう家具・家電・寝具・基本調理器具一式を完備しています。備品リストは下記の短期賃貸借契約書をご確認ください。通常使用で備品リストの家電等が故障した場合は、大家負担にて速やかに修理・交換いたします。</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- お買い物・飲食店・最寄駅アクセス -->
+          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 sm:p-5 space-y-3">
+            <h3 class="text-base sm:text-lg font-bold text-cedar">お買い物・飲食店・最寄駅アクセス</h3>
+            <p class="text-xs sm:text-sm text-ink">
+              青谷は静かな自然エリアのため、アパートのすぐ隣に商店や飲食店はありません。最寄りの生活拠点はJR大和路線でわずか2駅（約7分）の<strong>奈良県・王寺駅周辺</strong>で、スーパーマーケット、専門店、飲食店が充実しており、早朝から夜遅くまで1時間に約3〜7本の電車が運行しています。また、逆方向の<strong>河内国分エリア</strong>（高井田駅経由＋徒歩、自転車、または柏原市の平日無料循環バス「きらめき号」で約15分）にもスーパーや飲食店が揃っています。
+            </p>
+            <p class="text-xs sm:text-sm text-ink">
+              最寄駅は<strong>JR大和路線「河内堅上駅」</strong>で、アパートから徒歩約1分（約100m）です。
+            </p>
+            <div class="pt-1">
+              <h4 class="text-xs sm:text-sm font-bold text-ink">大阪主要エリアへの乗車時間目安</h4>
+              <ul class="list-disc pl-5 mt-1 space-y-1 text-xs sm:text-sm text-ink">
+                <li><strong>天王寺駅：</strong> 約32分（普通列車直通、または久宝寺駅で快速乗換）</li>
+                <li><strong>JR難波駅：</strong> 直通 約40分</li>
+                <li><strong>大阪・梅田駅：</strong> 約55分（乗換1回）</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 建物・敷地について -->
+          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 sm:p-5 space-y-2">
+            <h3 class="text-base sm:text-lg font-bold text-cedar">建物・敷地について</h3>
+            <p class="text-xs sm:text-sm text-ink">
+              青谷アパートは、かつての大学寮の大きな建物の半分をリノベーションして住居にした物件です。もう半分はオーナー用の倉庫（予備の家具や工具などを保管）として使っているため、私たちが時々荷物の出し入れに立ち寄る以外は、同じ建物内に他の居住者はおらず静かにお過ごしいただけます。
+            </p>
+            <p class="text-xs sm:text-sm text-ink">
+              建物自体は古く外観は年季が入っていますが、室内は改装済みで広々としており、清潔なユニットバスやIHクッキングヒーターを備え快適にお住まいいただけます。
+            </p>
+          </div>
+
+          <!-- ペットについて -->
+          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 sm:p-5 space-y-1.5">
+            <h3 class="text-base sm:text-lg font-bold text-cedar">ペットについて</h3>
+            <p class="text-xs sm:text-sm text-ink">
+              ペットによる大きな損傷が生じた場合の修繕費用をご負担いただければ、ペットの飼育も相談可能です（短期プランの場合は事前のご相談・承諾が必要です）。
+            </p>
+          </div>
+
+          <!-- インターネット環境 -->
+          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 sm:p-5 space-y-2">
+            <h3 class="text-base sm:text-lg font-bold text-cedar">インターネット環境</h3>
+            <p class="text-xs sm:text-sm text-ink">
+              青谷周辺は携帯電話の電波状況が通信会社によって不安定な場合があるため、ポケットWi-Fi等のモバイル回線よりも固定光回線のご利用が安心です。
+            </p>
+            <p class="text-xs sm:text-sm text-ink">
+              現在、短期滞在の方向けに固定光ファイバー回線の開通手続きを進めており、1月中旬頃に利用開始できる見込みです（利用料は家賃に含まれます）。
+            </p>
+          </div>
+
+          <!-- 駐車場 -->
+          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 sm:p-5 space-y-1.5">
+            <h3 class="text-base sm:text-lg font-bold text-cedar">駐車場</h3>
+            <p class="text-xs sm:text-sm text-ink">
+              敷地内に駐車スペースはありませんが、道路を挟んで目の前に有料の月極駐車場があります。お車・バイクの駐車をご希望の場合は詳細をご案内しますのでお知らせください。
+            </p>
+          </div>
+
+          <!-- 地域の暮らし・ゴミ出し -->
+          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 sm:p-5 space-y-2">
+            <h3 class="text-base sm:text-lg font-bold text-cedar">地域の暮らし・ゴミ出し</h3>
+            <p class="text-xs sm:text-sm text-ink">
+              長期・短期を問わず、柏原市の分別ルールと収集日に従ってゴミ出しを行っていただく必要があります。
+            </p>
+            <p class="text-xs sm:text-sm text-ink">
+              ゴミの分別方法や地域の生活情報など、ご不明な点があれば日本語・英語の両方で丁寧にサポートいたしますのでお気軽にご相談ください。
+            </p>
+          </div>
+
+          <!-- 賃貸借契約書 -->
+          <div class="rounded-xl bg-washi border border-stone-200/80 p-4 sm:p-5 space-y-3">
+            <h3 class="text-base sm:text-lg font-bold text-cedar">賃貸借契約書</h3>
+            <p class="text-xs sm:text-sm text-ink">
+              青谷アパートは自然エリアにある個人オーナー直接募集の物件のため、都市部の不動産仲介会社を通じた一般的な手続きとは一部異なる点があります。ご契約時に署名いただく契約条件の全文（サンプル）を下記リンクより事前にご確認いただけますので、ご希望の滞在期間に合わせてよくお読みください。
+            </p>
+            <p class="text-xs sm:text-sm text-ink">
+              現在、従来の長期賃貸に加えて短期家具家電付きプランの準備を進めているため、一部条件は契約締結前に変更となる場合や、ご希望に応じてご相談可能な場合があります。ご契約内容の目安として下記ページをご参照ください。
+            </p>
+            <div class="flex flex-col sm:flex-row flex-wrap gap-2.5 sm:gap-3 pt-1">
+              <a href="aotani-apartment-long-term-lease-ja.html" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-cedar hover:bg-cedarDark text-white font-semibold text-xs sm:text-sm transition-colors">
+                長期賃貸借契約書 →
+              </a>
+              <a href="aotani-apartment-short-term-lease-ja.html" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-cedar hover:bg-cedarDark text-white font-semibold text-xs sm:text-sm transition-colors">
+                短期賃貸借契約書 →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 周辺エリア案内コールアウト -->
+    <section id="local-area" class="scroll-mt-20 max-w-5xl mx-auto px-3.5 sm:px-6 pt-6 sm:pt-12 pb-2 sm:pb-4">
+      <div class="bg-cedar text-white rounded-2xl sm:rounded-3xl p-4 sm:p-8 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4 sm:gap-6">
+        <div class="space-y-1.5 max-w-2xl">
+          <h2 class="text-2xl sm:text-3xl font-bold leading-snug">周辺エリア案内</h2>
+          <div class="text-sm sm:text-base font-semibold text-emerald-200">アパート周辺の自然と暮らしを見る</div>
+          <p class="text-xs sm:text-sm text-emerald-50/90 leading-relaxed">
+            緑豊かな山歩きコース、王寺・河内国分のスーパーへ続く安全なサイクリングルート、近隣の公園や柏原市公式ガイドをご紹介しています。
+          </p>
+        </div>
+        <a href="discover-kashiwara-ja.html" class="shrink-0 inline-flex items-center justify-center w-full sm:w-auto px-5 py-2.5 sm:py-3.5 rounded-xl bg-white hover:bg-emerald-50 text-cedar font-semibold text-xs sm:text-sm transition-colors shadow-sm">
+          柏原エリア案内を見る →
+        </a>
+      </div>
+    </section>
+
+    <!-- お問い合わせセクション -->
+    <section id="contact" class="scroll-mt-20 max-w-5xl mx-auto px-3.5 sm:px-6 pt-6 pb-10 sm:pt-8 sm:pb-16">
+      <div class="bg-white rounded-2xl sm:rounded-3xl border border-stone-200 p-4 sm:p-10 shadow-sm grid md:grid-cols-12 gap-5 sm:gap-8 items-center">
+        <div class="md:col-span-7 space-y-3">
+          <span class="text-xs font-semibold uppercase tracking-wider text-cedar">大家直接のお問い合わせ</span>
+          <h2 class="text-xl sm:text-3xl font-bold text-ink">青谷アパートにご興味がありますか？</h2>
+          <p class="text-sm sm:text-base text-muted leading-relaxed">
+            不動産仲介会社を通さず、由起（日本語）または Andrew（英語）へ直接ご連絡いただけます。関西圏外や海外からのお申し込みの場合も、<strong>LINE・WhatsApp・Zoom・Google Meet でのライブオンライン内見</strong>に喜んで対応いたします。
+          </p>
+        </div>
+
+        <div class="md:col-span-5 bg-washi rounded-xl sm:rounded-2xl border border-stone-200 p-4 sm:p-5 space-y-3">
+          <div>
+            <div class="text-xs font-semibold text-muted">メール（推奨）</div>
+            <div class="flex items-center justify-between gap-2 mt-1">
+              <a href="mailto:aotani.andrew@gmail.com?subject=%E9%9D%92%E8%B0%B7%E3%82%A2%E3%83%91%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B" class="font-semibold text-cedar hover:underline break-all text-sm sm:text-base">
+                aotani.andrew@gmail.com
+              </a>
+              <button id="copyEmailBtn" type="button" class="shrink-0 px-2.5 py-1 rounded-md bg-white border border-stone-300 hover:bg-sand text-xs font-medium text-ink transition-colors">
+                コピー
+              </button>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-stone-200/80">
+            <div class="text-xs font-semibold text-muted">お電話</div>
+            <a href="tel:09059657017" class="font-semibold text-ink hover:text-cedar text-sm sm:text-base block mt-0.5">
+              090-5965-7017（Andrew / 由起）
+            </a>
+          </div>
+
+          <div class="pt-3 border-t border-stone-200/80">
+            <div class="text-xs font-semibold text-muted">Instagram</div>
+            <a href="https://www.instagram.com/kansai_country_rental/" target="_blank" rel="noopener noreferrer" class="font-semibold text-ink hover:text-cedar text-sm block mt-0.5">
+              @kansai_country_rental ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-stone-200 bg-sand/50 py-8 text-center text-xs text-muted px-4">
+    <div class="max-w-5xl mx-auto space-y-1">
+      <div class="font-semibold text-ink">Kansai Country Rental · 大阪府柏原市青谷</div>
+      <div>JR大和路線「河内堅上駅」すぐの大家直接賃貸物件</div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="写真ビューアー">
+    <button id="lightboxClose" type="button" aria-label="ギャラリーを閉じる" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center text-xl">&times;</button>
+    <button id="lightboxPrev" type="button" aria-label="前の写真" class="absolute left-3 sm:left-6 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center text-lg">&#8592;</button>
+    <div class="max-w-4xl w-full flex flex-col items-center gap-3">
+      <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="拡大写真" class="max-h-[78vh] max-w-full rounded-xl object-contain bg-black/40" />
+      <div id="lightboxCaption" class="text-sm text-white/90 font-medium text-center px-4"></div>
+    </div>
+    <button id="lightboxNext" type="button" aria-label="次の写真" class="absolute right-3 sm:right-6 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center text-lg">&#8594;</button>
+  </div>
+
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-xl bg-ink text-white text-xs sm:text-sm font-medium shadow-lg">aotani.andrew@gmail.com をコピーしました</div>
+
+  <script>
+    (function () {
+      const photoCaptions = [
+        '青谷アパート — 明るい2階ホールと階段',
+        '1階キッチン — IHコンロ付きの使いやすいキッチン',
+        '1階リビング — 広々としたリビングスペース',
+        '1階バスルーム — 清潔なユニットバス・シャワー',
+        '1階トイレ — 洋式トイレ設備',
+        '2階 洋室1 — 明るい独立個室（ルームシェアや書斎にも最適）',
+        '2階 洋室2 — 2つ目の独立ベッドルーム',
+        '2階 和室 — 明るい畳の多目的スペース',
+        '青谷アパート — 柏原市青谷の静かな外観',
+        '柏原市青谷を囲む緑豊かな山々の風景',
+        '間取り図 — 1階・2階 合計85㎡'
+      ];
+      const photos = photoCaptions.map(function (caption, idx) {
+        const imgEl = document.querySelector('#photos [data-photo-index="' + idx + '"] img');
+        return { src: imgEl ? imgEl.src : '', caption: caption };
+      });
+      let currentPhoto = 0;
+
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      mobileMenuBtn.addEventListener('click', function () { mobileMenu.classList.toggle('hidden'); });
+
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxCaption = document.getElementById('lightboxCaption');
+
+      function showPhoto(index) {
+        currentPhoto = (index + photos.length) % photos.length;
+        lightboxImg.src = photos[currentPhoto].src;
+        lightboxImg.alt = photos[currentPhoto].caption;
+        lightboxCaption.textContent = (currentPhoto + 1) + ' / ' + photos.length + ' — ' + photos[currentPhoto].caption;
+        lightbox.classList.remove('hidden');
+      }
+      function closeLightbox() { lightbox.classList.add('hidden'); }
+
+      document.querySelectorAll('[data-photo-index]').forEach(function (btn) {
+        btn.addEventListener('click', function () { showPhoto(parseInt(btn.getAttribute('data-photo-index'), 10)); });
+      });
+      document.getElementById('openFloorplanBtn').addEventListener('click', function () { showPhoto(10); });
+      document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+      document.getElementById('lightboxPrev').addEventListener('click', function () { showPhoto(currentPhoto - 1); });
+      document.getElementById('lightboxNext').addEventListener('click', function () { showPhoto(currentPhoto + 1); });
+      lightbox.addEventListener('click', function (e) { if (e.target === lightbox) closeLightbox(); });
+      document.addEventListener('keydown', function (e) {
+        if (lightbox.classList.contains('hidden')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') showPhoto(currentPhoto - 1);
+        if (e.key === 'ArrowRight') showPhoto(currentPhoto + 1);
+      });
+
+      const copyEmailBtn = document.getElementById('copyEmailBtn');
+      const toast = document.getElementById('toast');
+      let toastTimer = null;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.remove('hidden');
+        toast.classList.add('toast-enter');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toast.classList.add('hidden'); }, 2500);
+      }
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast(text + ' をコピーしました'); }
+        catch (err) { showToast('メール: ' + text); }
+        document.body.removeChild(ta);
+      }
+      copyEmailBtn.addEventListener('click', function () {
+        const email = 'aotani.andrew@gmail.com';
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(function () { showToast(email + ' をコピーしました'); }).catch(function () { fallbackCopy(email); });
+        } else { fallbackCopy(email); }
+      });
+    })();
+  </script>
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        var id = link.getAttribute('href').slice(1);
+        var target = id ? document.getElementById(id) : null;
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
