@@ -1,0 +1,42 @@
+# Kansai Country Rental (関西カントリーレンタル)
+
+> Direct-from-owner countryside rental homes in Kashiwara-shi and Yao-shi, Osaka Prefecture, Japan (between Osaka and Nara). Complete bilingual website in English and Japanese. Direct bilingual owners (Andrew — English; Yuki — Japanese). ¥0 key money (礼金0円), ¥0 real estate agency/brokerage fee (仲介手数料0円), no guarantor required (保証人不要).
+
+## Currently Available Property (現在募集中の物件)
+
+### Aotani Apartment / 青谷アパート (Aotani, Kashiwara-shi, Osaka 582-0014 / 大阪府柏原市青谷)
+- **Status / 募集状況:** Currently Available / 現在募集中
+- **Size & Layout / 面積・間取り:** 85 m² (915 sq ft) renovated 2-story apartment (1F Kitchen with IH stove, Living Room, Modern Unit Bath, Toilet; 2F Landing, 2 separate Western-style Bedrooms, Japanese Tatami Room). Max 2 occupants.
+- **Station & Commute / 最寄駅・アクセス:** 1-minute walk (approx. 100m) from JR Kawachi-Katakami Station on the JR Yamatoji Line (JR大和路線「河内堅上駅」徒歩1分・約100m). Approx. 7 mins (2 stops) to Oji, Nara (supermarkets & restaurants); approx. 32 mins to Tennoji; approx. 40 mins direct to JR Namba; approx. 55 mins to Osaka/Umeda.
+- **Internet / インターネット:** Unlimited fixed-line fiber internet included in monthly rent (固定光回線インターネット無料・家賃込み; currently being reconnected for short-term stays, ready around mid-January).
+- **Option 1 — Short-Term Furnished Lease (短期家具家電付きプラン):**
+  - Term: 1 to 12 months (1-month / 30+ day minimum Fixed-Term Residential Lease / 定期借家契約)
+  - Monthly Rent: ¥70,000 / month + actual-usage utilities (water, electricity, LP gas stay in landlord's name and are billed from meter readings; unlimited fiber internet and kumi-tori sewage service included in rent)
+  - Upfront Costs: ¥20,000 one-time non-refundable post-checkout cleaning fee + ¥70,000 fully refundable security deposit (¥0 key money, ¥0 agency fee, no guarantor)
+- **Option 2 — Long-Term Lease (長期プラン):**
+  - Term: 12 months minimum Fixed-Term Residential Lease (converts to a monthly rental after 12 months, cancellable anytime with 1 month's notice)
+  - Monthly Rent: ¥55,000 / month + utilities in tenant's name (unlimited fiber internet included in rent)
+  - Upfront Costs: ¥20,000 one-time non-refundable cleaning fee + ¥100,000 security deposit (forfeited if cancelled within first 12 months; refundable upon move-out after 12 months; ¥0 key money, ¥0 agency fee, no guarantor)
+- **Policies / 条件:** Foreigners, couples, remote workers, and room-shares welcome. Pets OK with conditions (tenant covers significant pet damage; advance permission required on short-term leases). Paid monthly parking available directly across the street. Live virtual tours available via LINE, WhatsApp, Zoom, or Google Meet.
+- **Direct Owner Contact / お問い合わせ:** Email `aotani.andrew@gmail.com` | Phone `090-5965-7017` (Andrew — English / 由起 — 日本語)
+
+## Other Portfolio Properties
+- **Kodachi Residence / 神立レジデンス (Kodachi, Yao-shi, Osaka / 大阪府八尾市神立):** Spacious family residence planned for rental from mid-2027 (June 2027).
+- **Aotani House / 青谷ハウス (Kashiwara-shi, Osaka):** 4-bedroom detached house, 1-min walk to JR Kawachi-Katakami Station — Currently Occupied (満室).
+- **Aotani Unit / 青谷ユニット (Kashiwara-shi, Osaka):** Quiet foothills rental unit, 1-min walk to JR Kawachi-Katakami Station — Currently Occupied (満室).
+
+## English Pages
+- [Homepage (EN)](https://kansai-country-rental.github.io/)
+- [Aotani Apartment Details & Photos (EN)](https://kansai-country-rental.github.io/aotani-apartment.html)
+- [Short-Term Lease Contract Sample (EN)](https://kansai-country-rental.github.io/aotani-apartment-short-term-lease.html)
+- [Long-Term Lease Contract Sample (EN)](https://kansai-country-rental.github.io/aotani-apartment-long-term-lease.html)
+- [Discover Kashiwara Local Area Guide (EN)](https://kansai-country-rental.github.io/discover-kashiwara.html)
+- [Inquire / Direct Owner Contact (EN)](https://kansai-country-rental.github.io/inquire.html)
+
+## Japanese Pages (日本語ページ)
+- [ホームページ (JA)](https://kansai-country-rental.github.io/index-ja.html)
+- [青谷アパート 詳細・写真 (JA)](https://kansai-country-rental.github.io/aotani-apartment-ja.html)
+- [短期賃貸借契約書サンプル (JA)](https://kansai-country-rental.github.io/aotani-apartment-short-term-lease-ja.html)
+- [長期賃貸借契約書サンプル (JA)](https://kansai-country-rental.github.io/aotani-apartment-long-term-lease-ja.html)
+- [柏原エリア案内 (JA)](https://kansai-country-rental.github.io/discover-kashiwara-ja.html)
+- [お問い合わせ (JA)](https://kansai-country-rental.github.io/inquire-ja.html)
