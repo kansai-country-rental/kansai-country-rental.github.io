@@ -30,6 +30,7 @@
 - [Aotani Apartment Details & Photos (EN)](https://kansai-country-rental.github.io/aotani-apartment.html)
 - [Short-Term Lease Contract Sample (EN)](https://kansai-country-rental.github.io/aotani-apartment-short-term-lease.html)
 - [Long-Term Lease Contract Sample (EN)](https://kansai-country-rental.github.io/aotani-apartment-long-term-lease.html)
+- [Frequently Asked Questions / FAQ (EN)](https://kansai-country-rental.github.io/faq.html)
 - [Discover Kashiwara Local Area Guide (EN)](https://kansai-country-rental.github.io/discover-kashiwara.html)
 - [Inquire / Direct Owner Contact (EN)](https://kansai-country-rental.github.io/inquire.html)
 
@@ -38,5 +39,6 @@
 - [青谷アパート 詳細・写真 (JA)](https://kansai-country-rental.github.io/aotani-apartment-ja.html)
 - [短期賃貸借契約書サンプル (JA)](https://kansai-country-rental.github.io/aotani-apartment-short-term-lease-ja.html)
 - [長期賃貸借契約書サンプル (JA)](https://kansai-country-rental.github.io/aotani-apartment-long-term-lease-ja.html)
+- [よくある質問 / FAQ (JA)](https://kansai-country-rental.github.io/faq-ja.html)
 - [柏原エリア案内 (JA)](https://kansai-country-rental.github.io/discover-kashiwara-ja.html)
 - [お問い合わせ (JA)](https://kansai-country-rental.github.io/inquire-ja.html)
